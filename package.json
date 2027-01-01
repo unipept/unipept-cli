@@ -57,8 +57,6 @@
     "@pollyjs/core": "^6.0.6",
     "@pollyjs/persister-fs": "^6.0.6",
     "@types/node": "^26",
-    "@typescript-eslint/eslint-plugin": "^8.54.0",
-    "@typescript-eslint/parser": "^8.54.0",
     "eslint": "10.17.0",
     "globals": "^17.3.0",
     "mock-stdin": "^1.0.0",
